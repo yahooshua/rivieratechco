@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote — Riviera Tech Co. Logo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #F5F3ED;
+            color: #1C1A1A;
+            line-height: 1.6;
+        }
+        .hero {
+            background: #1B5E5E;
+            color: #F5F3ED;
+            text-align: center;
+            padding: 56px 24px 48px;
+        }
+        .hero h1 {
+            font-family: 'Cinzel', Georgia, serif;
+            font-size: 1.75rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            margin-bottom: 8px;
+        }
+        .hero p {
+            font-size: 1rem;
+            opacity: 0.8;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+        .vote-cta {
+            background: #C9A96E;
+            color: #1C1A1A;
+            text-align: center;
+            padding: 16px 24px;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            letter-spacing: 0.02em;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 48px 24px;
+        }
+        .logo-card {
+            background: white;
+            border-radius: 16px;
+            border: 1px solid rgba(28,26,26,0.08);
+            margin-bottom: 32px;
+            overflow: hidden;
+        }
+        .logo-card-header {
+            padding: 20px 24px 16px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .number {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #1B5E5E;
+            color: white;
+            font-family: 'Cinzel', Georgia, serif;
+            font-weight: 700;
+            font-size: 1.125rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .logo-card-header h2 {
+            font-size: 1.125rem;
+            font-weight: 600;
+        }
+        .logo-card-header p {
+            font-size: 0.8125rem;
+            color: rgba(28,26,26,0.55);
+            margin-top: 2px;
+        }
+        .previews {
+            display: flex;
+            border-top: 1px solid rgba(28,26,26,0.06);
+        }
+        .preview-half {
+            flex: 1;
+            padding: 32px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+        .preview-half:first-child {
+            border-right: 1px solid rgba(28,26,26,0.06);
+            background: #F5F3ED;
+        }
+        .preview-half:last-child {
+            background: #1C1A1A;
+        }
+        .preview-label {
+            font-size: 0.625rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 600;
+        }
+        .preview-label-light { color: rgba(28,26,26,0.35); }
+        .preview-label-dark { color: rgba(245,243,237,0.35); }
+        .wordmark {
+            font-family: 'Cinzel', Georgia, serif;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+        }
+        .wordmark-light { color: #1C1A1A; }
+        .wordmark-dark { color: #C9A96E; }
+        .tagline {
+            font-size: 0.625rem;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            margin-top: -10px;
+        }
+        .tagline-light { color: rgba(28,26,26,0.45); }
+        .tagline-dark { color: rgba(201,169,110,0.6); }
+
+        @media (max-width: 520px) {
+            .previews { flex-direction: column; }
+            .preview-half:first-child { border-right: none; border-bottom: 1px solid rgba(28,26,26,0.06); }
+            .hero h1 { font-size: 1.375rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>Help Us Pick a Logo</h1>
+        <p>Riviera Tech Co. is getting a new mark. Which one feels right? Reply with 1, 2, 3, or 4.</p>
+    </div>
+    <div class="vote-cta">
+        Text or DM your vote: 1, 2, 3, or 4
+    </div>
+
+    <div class="container">
+
+        <!-- Concept 1 -->
+        <div class="logo-card">
+            <div class="logo-card-header">
+                <div class="number">1</div>
+                <div>
+                    <h2>The Refined Wheel</h2>
+                    <p>Your ship's wheel, distilled to clean geometry. Maritime Santa Barbara meets precision.</p>
+                </div>
+            </div>
+            <div class="previews">
+                <div class="preview-half">
+                    <span class="preview-label preview-label-light">Light</span>
+                    <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="32" cy="32" r="26" stroke="#1B5E5E" stroke-width="2.5" fill="none"/>
+                        <line x1="32" y1="6" x2="32" y2="20" stroke="#1B5E5E" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="32" y1="44" x2="32" y2="58" stroke="#1B5E5E" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="6" y1="32" x2="20" y2="32" stroke="#1B5E5E" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="44" y1="32" x2="58" y2="32" stroke="#1B5E5E" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="13.6" y1="13.6" x2="23.5" y2="23.5" stroke="#1B5E5E" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="40.5" y1="40.5" x2="50.4" y2="50.4" stroke="#1B5E5E" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="13.6" y1="50.4" x2="23.5" y2="40.5" stroke="#1B5E5E" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="40.5" y1="23.5" x2="50.4" y2="13.6" stroke="#1B5E5E" stroke-width="2.5" stroke-linecap="round"/>
+                        <circle cx="32" cy="6" r="3" fill="#C9A96E"/>
+                        <circle cx="32" cy="58" r="3" fill="#C9A96E"/>
+                        <circle cx="6" cy="32" r="3" fill="#C9A96E"/>
+                        <circle cx="58" cy="32" r="3" fill="#C9A96E"/>
+                        <circle cx="13.6" cy="13.6" r="3" fill="#C9A96E"/>
+                        <circle cx="50.4" cy="50.4" r="3" fill="#C9A96E"/>
+                        <circle cx="13.6" cy="50.4" r="3" fill="#C9A96E"/>
+                        <circle cx="50.4" cy="13.6" r="3" fill="#C9A96E"/>
+                        <circle cx="32" cy="32" r="10" stroke="#C9A96E" stroke-width="2" fill="none"/>
+                        <circle cx="32" cy="32" r="4" fill="#C9A96E"/>
+                    </svg>
+                    <div class="wordmark wordmark-light">Riviera</div>
+                    <div class="tagline tagline-light">Tech Co.</div>
+                </div>
+                <div class="preview-half">
+                    <span class="preview-label preview-label-dark">Dark</span>
+                    <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="32" cy="32" r="26" stroke="#F5F3ED" stroke-width="2.5" fill="none"/>
+                        <line x1="32" y1="6" x2="32" y2="20" stroke="#F5F3ED" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="32" y1="44" x2="32" y2="58" stroke="#F5F3ED" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="6" y1="32" x2="20" y2="32" stroke="#F5F3ED" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="44" y1="32" x2="58" y2="32" stroke="#F5F3ED" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="13.6" y1="13.6" x2="23.5" y2="23.5" stroke="#F5F3ED" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="40.5" y1="40.5" x2="50.4" y2="50.4" stroke="#F5F3ED" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="13.6" y1="50.4" x2="23.5" y2="40.5" stroke="#F5F3ED" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="40.5" y1="23.5" x2="50.4" y2="13.6" stroke="#F5F3ED" stroke-width="2.5" stroke-linecap="round"/>
+                        <circle cx="32" cy="6" r="3" fill="#C9A96E"/>
+                        <circle cx="32" cy="58" r="3" fill="#C9A96E"/>
+                        <circle cx="6" cy="32" r="3" fill="#C9A96E"/>
+                        <circle cx="58" cy="32" r="3" fill="#C9A96E"/>
+                        <circle cx="13.6" cy="13.6" r="3" fill="#C9A96E"/>
+                        <circle cx="50.4" cy="50.4" r="3" fill="#C9A96E"/>
+                        <circle cx="13.6" cy="50.4" r="3" fill="#C9A96E"/>
+                        <circle cx="50.4" cy="13.6" r="3" fill="#C9A96E"/>
+                        <circle cx="32" cy="32" r="10" stroke="#C9A96E" stroke-width="2" fill="none"/>
+                        <circle cx="32" cy="32" r="4" fill="#C9A96E"/>
+                    </svg>
+                    <div class="wordmark wordmark-dark">Riviera</div>
+                    <div class="tagline tagline-dark">Tech Co.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Concept 2 -->
+        <div class="logo-card">
+            <div class="logo-card-header">
+                <div class="number">2</div>
+                <div>
+                    <h2>The Andalusian Star</h2>
+                    <p>The Lobero Theatre's eight-pointed star meets a gear. Spanish tile geometry.</p>
+                </div>
+            </div>
+            <div class="previews">
+                <div class="preview-half">
+                    <span class="preview-label preview-label-light">Light</span>
+                    <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="32" cy="32" r="28" stroke="#1B5E5E" stroke-width="2" fill="none"/>
+                        <rect x="14" y="14" width="36" height="36" rx="2" stroke="#1B5E5E" stroke-width="2" fill="none" transform="rotate(45 32 32)"/>
+                        <rect x="14" y="14" width="36" height="36" rx="2" stroke="#1B5E5E" stroke-width="2" fill="none"/>
+                        <circle cx="32" cy="32" r="12" stroke="#C9A96E" stroke-width="2.5" fill="none"/>
+                        <rect x="30" y="18" width="4" height="4" rx="1" fill="#C9A96E"/>
+                        <rect x="30" y="42" width="4" height="4" rx="1" fill="#C9A96E"/>
+                        <rect x="18" y="30" width="4" height="4" rx="1" fill="#C9A96E"/>
+                        <rect x="42" y="30" width="4" height="4" rx="1" fill="#C9A96E"/>
+                        <rect x="21.5" y="21.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 23.5 23.5)"/>
+                        <rect x="38.5" y="38.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 40.5 40.5)"/>
+                        <rect x="21.5" y="38.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 23.5 40.5)"/>
+                        <rect x="38.5" y="21.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 40.5 23.5)"/>
+                        <circle cx="32" cy="32" r="5" fill="#C9A96E"/>
+                    </svg>
+                    <div class="wordmark wordmark-light">Riviera</div>
+                    <div class="tagline tagline-light">Tech Co.</div>
+                </div>
+                <div class="preview-half">
+                    <span class="preview-label preview-label-dark">Dark</span>
+                    <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="32" cy="32" r="28" stroke="#F5F3ED" stroke-width="2" fill="none"/>
+                        <rect x="14" y="14" width="36" height="36" rx="2" stroke="#F5F3ED" stroke-width="2" fill="none" transform="rotate(45 32 32)"/>
+                        <rect x="14" y="14" width="36" height="36" rx="2" stroke="#F5F3ED" stroke-width="2" fill="none"/>
+                        <circle cx="32" cy="32" r="12" stroke="#C9A96E" stroke-width="2.5" fill="none"/>
+                        <rect x="30" y="18" width="4" height="4" rx="1" fill="#C9A96E"/>
+                        <rect x="30" y="42" width="4" height="4" rx="1" fill="#C9A96E"/>
+                        <rect x="18" y="30" width="4" height="4" rx="1" fill="#C9A96E"/>
+                        <rect x="42" y="30" width="4" height="4" rx="1" fill="#C9A96E"/>
+                        <rect x="21.5" y="21.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 23.5 23.5)"/>
+                        <rect x="38.5" y="38.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 40.5 40.5)"/>
+                        <rect x="21.5" y="38.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 23.5 40.5)"/>
+                        <rect x="38.5" y="21.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 40.5 23.5)"/>
+                        <circle cx="32" cy="32" r="5" fill="#C9A96E"/>
+                    </svg>
+                    <div class="wordmark wordmark-dark">Riviera</div>
+                    <div class="tagline tagline-dark">Tech Co.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Concept 3 -->
+        <div class="logo-card">
+            <div class="logo-card-header">
+                <div class="number">3</div>
+                <div>
+                    <h2>The Mission Arch</h2>
+                    <p>Mission Santa Barbara's bell tower arch, with a gear embedded inside.</p>
+                </div>
+            </div>
+            <div class="previews">
+                <div class="preview-half">
+                    <span class="preview-label preview-label-light">Light</span>
+                    <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 56V28C8 16 18 6 32 6C46 6 56 16 56 28V56" stroke="#1B5E5E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        <path d="M14 56V28C14 19 22 12 32 12C42 12 50 19 50 28V56" stroke="#1B5E5E" stroke-width="1.5" fill="none" opacity="0.4"/>
+                        <circle cx="32" cy="34" r="10" stroke="#C9A96E" stroke-width="2.5" fill="none"/>
+                        <line x1="32" y1="22" x2="32" y2="24" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="32" y1="44" x2="32" y2="46" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="20" y1="34" x2="22" y2="34" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="42" y1="34" x2="44" y2="34" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="23.5" y1="25.5" x2="25" y2="27" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="39" y1="41" x2="40.5" y2="42.5" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="23.5" y1="42.5" x2="25" y2="41" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="39" y1="27" x2="40.5" y2="25.5" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="32" cy="34" r="3.5" fill="#C9A96E"/>
+                        <line x1="6" y1="56" x2="58" y2="56" stroke="#1B5E5E" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                    <div class="wordmark wordmark-light">Riviera</div>
+                    <div class="tagline tagline-light">Tech Co.</div>
+                </div>
+                <div class="preview-half">
+                    <span class="preview-label preview-label-dark">Dark</span>
+                    <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 56V28C8 16 18 6 32 6C46 6 56 16 56 28V56" stroke="#F5F3ED" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        <path d="M14 56V28C14 19 22 12 32 12C42 12 50 19 50 28V56" stroke="#F5F3ED" stroke-width="1.5" fill="none" opacity="0.4"/>
+                        <circle cx="32" cy="34" r="10" stroke="#C9A96E" stroke-width="2.5" fill="none"/>
+                        <line x1="32" y1="22" x2="32" y2="24" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="32" y1="44" x2="32" y2="46" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="20" y1="34" x2="22" y2="34" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="42" y1="34" x2="44" y2="34" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="23.5" y1="25.5" x2="25" y2="27" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="39" y1="41" x2="40.5" y2="42.5" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="23.5" y1="42.5" x2="25" y2="41" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="39" y1="27" x2="40.5" y2="25.5" stroke="#C9A96E" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="32" cy="34" r="3.5" fill="#C9A96E"/>
+                        <line x1="6" y1="56" x2="58" y2="56" stroke="#F5F3ED" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                    <div class="wordmark wordmark-dark">Riviera</div>
+                    <div class="tagline tagline-dark">Tech Co.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Concept 4 -->
+        <div class="logo-card">
+            <div class="logo-card-header">
+                <div class="number">4</div>
+                <div>
+                    <h2>The Riviera Badge</h2>
+                    <p>Art deco dot border, gear center, two-tone hub. Like a vintage building plaque.</p>
+                </div>
+            </div>
+            <div class="previews">
+                <div class="preview-half">
+                    <span class="preview-label preview-label-light">Light</span>
+                    <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="32" cy="32" r="29" stroke="#1B5E5E" stroke-width="1.5" fill="none"/>
+                        <circle cx="32" cy="3" r="1.5" fill="#1B5E5E"/>
+                        <circle cx="32" cy="61" r="1.5" fill="#1B5E5E"/>
+                        <circle cx="3" cy="32" r="1.5" fill="#1B5E5E"/>
+                        <circle cx="61" cy="32" r="1.5" fill="#1B5E5E"/>
+                        <circle cx="11.5" cy="11.5" r="1.5" fill="#1B5E5E"/>
+                        <circle cx="52.5" cy="52.5" r="1.5" fill="#1B5E5E"/>
+                        <circle cx="11.5" cy="52.5" r="1.5" fill="#1B5E5E"/>
+                        <circle cx="52.5" cy="11.5" r="1.5" fill="#1B5E5E"/>
+                        <circle cx="32" cy="32" r="24" stroke="#1B5E5E" stroke-width="1" fill="none" opacity="0.5"/>
+                        <circle cx="32" cy="32" r="14" stroke="#C9A96E" stroke-width="2.5" fill="none"/>
+                        <rect x="30" y="16" width="4" height="3" rx="0.5" fill="#C9A96E"/>
+                        <rect x="30" y="45" width="4" height="3" rx="0.5" fill="#C9A96E"/>
+                        <rect x="16" y="30" width="3" height="4" rx="0.5" fill="#C9A96E"/>
+                        <rect x="45" y="30" width="3" height="4" rx="0.5" fill="#C9A96E"/>
+                        <rect x="20.3" y="20.3" width="3" height="3" rx="0.5" fill="#C9A96E" transform="rotate(45 21.8 21.8)"/>
+                        <rect x="40.7" y="40.7" width="3" height="3" rx="0.5" fill="#C9A96E" transform="rotate(45 42.2 42.2)"/>
+                        <rect x="20.3" y="40.7" width="3" height="3" rx="0.5" fill="#C9A96E" transform="rotate(45 21.8 42.2)"/>
+                        <rect x="40.7" y="20.3" width="3" height="3" rx="0.5" fill="#C9A96E" transform="rotate(45 42.2 21.8)"/>
+                        <circle cx="32" cy="32" r="5" fill="#C9A96E"/>
+                        <circle cx="32" cy="32" r="2.5" fill="#1B5E5E"/>
+                    </svg>
+                    <div class="wordmark wordmark-light">Riviera</div>
+                    <div class="tagline tagline-light">Tech Co.</div>
+                </div>
+                <div class="preview-half">
+                    <span class="preview-label preview-label-dark">Dark</span>
+                    <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="32" cy="32" r="29" stroke="#F5F3ED" stroke-width="1.5" fill="none"/>
+                        <circle cx="32" cy="3" r="1.5" fill="#F5F3ED"/>
+                        <circle cx="32" cy="61" r="1.5" fill="#F5F3ED"/>
+                        <circle cx="3" cy="32" r="1.5" fill="#F5F3ED"/>
+                        <circle cx="61" cy="32" r="1.5" fill="#F5F3ED"/>
+                        <circle cx="11.5" cy="11.5" r="1.5" fill="#F5F3ED"/>
+                        <circle cx="52.5" cy="52.5" r="1.5" fill="#F5F3ED"/>
+                        <circle cx="11.5" cy="52.5" r="1.5" fill="#F5F3ED"/>
+                        <circle cx="52.5" cy="11.5" r="1.5" fill="#F5F3ED"/>
+                        <circle cx="32" cy="32" r="24" stroke="#F5F3ED" stroke-width="1" fill="none" opacity="0.4"/>
+                        <circle cx="32" cy="32" r="14" stroke="#C9A96E" stroke-width="2.5" fill="none"/>
+                        <rect x="30" y="16" width="4" height="3" rx="0.5" fill="#C9A96E"/>
+                        <rect x="30" y="45" width="4" height="3" rx="0.5" fill="#C9A96E"/>
+                        <rect x="16" y="30" width="3" height="4" rx="0.5" fill="#C9A96E"/>
+                        <rect x="45" y="30" width="3" height="4" rx="0.5" fill="#C9A96E"/>
+                        <rect x="20.3" y="20.3" width="3" height="3" rx="0.5" fill="#C9A96E" transform="rotate(45 21.8 21.8)"/>
+                        <rect x="40.7" y="40.7" width="3" height="3" rx="0.5" fill="#C9A96E" transform="rotate(45 42.2 42.2)"/>
+                        <rect x="20.3" y="40.7" width="3" height="3" rx="0.5" fill="#C9A96E" transform="rotate(45 21.8 42.2)"/>
+                        <rect x="40.7" y="20.3" width="3" height="3" rx="0.5" fill="#C9A96E" transform="rotate(45 42.2 21.8)"/>
+                        <circle cx="32" cy="32" r="5" fill="#C9A96E"/>
+                        <circle cx="32" cy="32" r="2.5" fill="#1B5E5E"/>
+                    </svg>
+                    <div class="wordmark wordmark-dark">Riviera</div>
+                    <div class="tagline tagline-dark">Tech Co.</div>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align:center; padding: 24px 0 48px; color: rgba(28,26,26,0.5); font-size: 0.875rem;">
+            Teal <span style="color:#1B5E5E; font-weight:600;">#1B5E5E</span> &middot; Gold <span style="color:#C9A96E; font-weight:600;">#C9A96E</span> &middot; Cream <span style="color:#1C1A1A; font-weight:600;">#F5F3ED</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
