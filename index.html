@@ -2,335 +2,1170 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Riviera Tech Co. is a Santa Barbara MSP offering business IT support, kids' internet safety, and senior &amp; elderly tech support for aging parents. One relationship, three problems solved.">
-    <meta name="keywords" content="senior tech support Santa Barbara, elderly tech support, IT support for seniors, aging parent tech help, managed IT services Santa Barbara, small business IT support, kids internet safety, family tech support">
-    <link rel="canonical" href="https://www.rivtechco.com/">
-    <meta name="robots" content="index, follow">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Riviera Tech Co. | Santa Barbara IT Support for Your Business & Family">
-    <meta property="og:description" content="Santa Barbara MSP offering business IT support, kids' internet safety, and senior & elderly tech support for aging parents. One relationship, three problems solved.">
-    <meta property="og:url" content="https://www.rivtechco.com/">
-    <meta property="og:image" content="https://www.rivtechco.com/logo.jpg">
-    <meta property="og:locale" content="en_US">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Riviera Tech Co. | Santa Barbara IT Support for Your Business & Family">
-    <meta name="twitter:description" content="Santa Barbara MSP offering business IT support, kids' internet safety, and senior & elderly tech support for aging parents.">
-    <link rel="icon" type="image/jpg" href="logo.jpg">
-    <title>Riviera Tech Co. | Santa Barbara IT Support for Your Business & Family</title>
-    <link rel="stylesheet" href="style.css">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Riviera Tech Co.",
-      "description": "Santa Barbara MSP providing business IT support, kids' internet safety, and senior & elderly tech support for aging parents.",
-      "url": "https://www.rivtechco.com/",
-      "telephone": "+18055195951",
-      "image": "https://www.rivtechco.com/logo.jpg",
-      "priceRange": "$125-$850",
-      "areaServed": [
-        {"@type": "City", "name": "Santa Barbara"},
-        {"@type": "City", "name": "Goleta"},
-        {"@type": "City", "name": "Montecito"},
-        {"@type": "City", "name": "Carpinteria"}
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Santa Barbara",
-        "addressRegion": "CA",
-        "addressCountry": "US"
-      },
-      "makesOffer": [
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Business IT / Managed Services"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Senior & Elderly Tech Support"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kids' Internet Safety & Parental Controls"}}
-      ]
-    }
-    </script>
+    <title>Riviera Tech Co. | Santa Barbara IT Support for Business & Family</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-cream: #F5F3ED;
+            --bg-white: #FFFFFF;
+            --bg-warm: #EDE9E0;
+            --text-primary: #1C1A1A;
+            --text-secondary: rgba(28, 26, 26, 0.60);
+            --text-muted: rgba(28, 26, 26, 0.40);
+            --accent: #2D5A5A;
+            --accent-hover: #234848;
+            --accent-light: rgba(45, 90, 90, 0.08);
+            --border: rgba(28, 26, 26, 0.10);
+            --border-light: rgba(28, 26, 26, 0.06);
+            --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+            --shadow-md: 0 4px 20px rgba(0,0,0,0.06);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-cream);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .display {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 600;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+        }
+
+        h1.display { font-size: clamp(2.5rem, 5vw, 4rem); }
+        h2.display { font-size: clamp(2rem, 4vw, 3rem); }
+        h3.display { font-size: clamp(1.5rem, 3vw, 2rem); }
+
+        .label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section { padding: 96px 0; }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(245, 243, 237, 0.88);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-mark {
+            width: 32px;
+            height: 32px;
+            background: var(--accent);
+            border-radius: var(--radius-sm);
+            display: grid;
+            place-items: center;
+            color: white;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        nav {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: color var(--transition);
+            padding: 6px 0;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1.5px;
+            background: var(--accent);
+            transition: width var(--transition);
+        }
+
+        nav a:hover { color: var(--text-primary); }
+        nav a:hover::after { width: 100%; }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: var(--radius-sm);
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all var(--transition);
+            cursor: pointer;
+            border: none;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-warm);
+            border-color: var(--text-muted);
+        }
+
+        .btn-large {
+            padding: 16px 32px;
+            font-size: 1rem;
+        }
+
+        .hero {
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .hero-label { margin-bottom: 24px; }
+
+        .hero h1 {
+            margin-bottom: 24px;
+            max-width: 560px;
+        }
+
+        .hero h1 em {
+            font-style: italic;
+            color: var(--accent);
+        }
+
+        .hero p.lead {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            max-width: 480px;
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .hero-phone {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-decoration: none;
+        }
+
+        .hero-phone:hover { color: var(--text-primary); }
+
+        .hero-visual {
+            position: relative;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .hero-card {
+            background: var(--bg-white);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
+
+        .hero-card:nth-child(2) { transform: translateY(32px); }
+        .hero-card:nth-child(3) { transform: translateY(-16px); }
+        .hero-card:nth-child(4) { transform: translateY(16px); }
+
+        .hero-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .hero-card:nth-child(2):hover { transform: translateY(28px); }
+
+        .hero-card-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: var(--radius-sm);
+            display: grid;
+            place-items: center;
+            font-size: 1.25rem;
+            margin-bottom: 16px;
+        }
+
+        .hero-card-icon.office { background: var(--accent-light); }
+        .hero-card-icon.safety { background: rgba(45, 90, 90, 0.06); }
+        .hero-card-icon.senior { background: rgba(45, 90, 90, 0.04); }
+
+        .hero-card h4 {
+            font-size: 0.9375rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .hero-card p {
+            font-size: 0.8125rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        .local-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--bg-white);
+            border: 1px solid var(--border-light);
+            padding: 8px 16px;
+            border-radius: 100px;
+            font-size: 0.8125rem;
+            color: var(--text-secondary);
+            margin-bottom: 32px;
+        }
+
+        .local-badge::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: #16c456;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .section-header {
+            max-width: 640px;
+            margin-bottom: 64px;
+        }
+
+        .section-header .label {
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .section-header h2 { margin-bottom: 16px; }
+
+        .section-header p {
+            color: var(--text-secondary);
+            font-size: 1.0625rem;
+            line-height: 1.7;
+        }
+
+        .services { background: var(--bg-white); }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .service-card {
+            padding: 40px 32px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-light);
+            transition: all var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--accent);
+            transform: scaleX(0);
+            transition: transform var(--transition);
+        }
+
+        .service-card:hover {
+            border-color: var(--border);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .service-card:hover::before { transform: scaleX(1); }
+
+        .service-card .icon {
+            width: 56px;
+            height: 56px;
+            border-radius: var(--radius-md);
+            display: grid;
+            place-items: center;
+            font-size: 1.5rem;
+            margin-bottom: 24px;
+            background: var(--accent-light);
+        }
+
+        .service-card h3 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: var(--text-secondary);
+            font-size: 0.9375rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .service-card ul { list-style: none; }
+
+        .service-card ul li {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            padding: 6px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .service-card ul li::before {
+            content: '\2014';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .spotlight { background: var(--bg-cream); }
+
+        .spotlight-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .spotlight-stats {
+            display: flex;
+            gap: 40px;
+            margin: 32px 0;
+            padding: 24px 0;
+            border-top: 1px solid var(--border-light);
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .stat {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .stat-label {
+            font-size: 0.8125rem;
+            color: var(--text-muted);
+        }
+
+        .spotlight-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 32px;
+        }
+
+        .feature-chip {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px;
+            background: var(--bg-white);
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-light);
+            text-decoration: none;
+            color: inherit;
+            transition: all var(--transition);
+        }
+
+        .feature-chip:hover {
+            border-color: var(--border);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .feature-chip .icon {
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-sm);
+            background: var(--accent-light);
+            display: grid;
+            place-items: center;
+            font-size: 1.125rem;
+            flex-shrink: 0;
+        }
+
+        .feature-chip h4 {
+            font-size: 0.9375rem;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .feature-chip span {
+            font-size: 0.8125rem;
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .pricing { background: var(--bg-white); }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .pricing-card {
+            padding: 32px 28px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-light);
+            transition: all var(--transition);
+            position: relative;
+        }
+
+        .pricing-card:hover {
+            border-color: var(--border);
+            box-shadow: var(--shadow-md);
+        }
+
+        .pricing-card.featured {
+            border-color: var(--accent);
+            background: var(--accent-light);
+        }
+
+        .pricing-card.featured::before {
+            content: 'Most Popular';
+            position: absolute;
+            top: -1px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--accent);
+            color: white;
+            font-size: 0.6875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            padding: 4px 16px;
+            border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+        }
+
+        .pricing-card h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .pricing-card .price {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.25rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .pricing-card .price span {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--text-muted);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .pricing-card .period {
+            font-size: 0.8125rem;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        .pricing-card p.description {
+            font-size: 0.8125rem;
+            color: var(--text-secondary);
+            margin-bottom: 24px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .pricing-card ul {
+            list-style: none;
+            margin-bottom: 28px;
+        }
+
+        .pricing-card ul li {
+            font-size: 0.875rem;
+            padding: 6px 0;
+            padding-left: 20px;
+            position: relative;
+            color: var(--text-secondary);
+        }
+
+        .pricing-card ul li::before {
+            content: '\2713';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .pricing-card .btn {
+            width: 100%;
+            justify-content: center;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .why-item {
+            text-align: center;
+            padding: 0 16px;
+        }
+
+        .why-item .icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: var(--bg-white);
+            border: 1px solid var(--border-light);
+            display: grid;
+            place-items: center;
+            font-size: 1.5rem;
+            margin: 0 auto 24px;
+        }
+
+        .why-item h3 {
+            font-size: 1.0625rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .why-item p {
+            font-size: 0.9375rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .founder { background: var(--bg-white); }
+
+        .founder-grid {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 64px;
+            align-items: start;
+        }
+
+        .founder-photo {
+            aspect-ratio: 3/4;
+            background: var(--bg-warm);
+            border-radius: var(--radius-lg);
+            display: grid;
+            place-items: center;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+        }
+
+        .founder-photo-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .founder-content .label {
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .founder-content h2 { margin-bottom: 20px; }
+
+        .founder-content p {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 16px;
+            font-size: 1rem;
+        }
+
+        .founder-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .founder-meta span {
+            font-size: 0.8125rem;
+            color: var(--text-muted);
+            padding: 6px 14px;
+            background: var(--bg-cream);
+            border-radius: 100px;
+            border: 1px solid var(--border-light);
+        }
+
+        .cta {
+            background: var(--accent);
+            color: white;
+            text-align: center;
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .cta .container { position: relative; }
+
+        .cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 16px;
+        }
+
+        .cta p {
+            opacity: 0.8;
+            font-size: 1.0625rem;
+            margin-bottom: 32px;
+            max-width: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta .btn-primary {
+            background: white;
+            color: var(--accent);
+        }
+
+        .cta .btn-primary:hover { background: var(--bg-cream); }
+
+        .cta-phone {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 20px;
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 0.9375rem;
+            transition: color var(--transition);
+        }
+
+        .cta-phone:hover { color: white; }
+
+        footer {
+            background: var(--text-primary);
+            color: rgba(255,255,255,0.5);
+            padding: 48px 0;
+            font-size: 0.8125rem;
+        }
+
+        footer .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        footer a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+        }
+
+        footer a:hover { color: white; }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-primary);
+        }
+
+        @media (max-width: 1024px) {
+            .pricing-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 768px) {
+            .section { padding: 64px 0; }
+
+            .hero-grid,
+            .spotlight-grid,
+            .founder-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+
+            .services-grid,
+            .why-grid { grid-template-columns: 1fr; }
+
+            .pricing-grid {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+                margin: 0 auto;
+            }
+
+            .hero-visual { order: -1; }
+
+            .hero-card:nth-child(2),
+            .hero-card:nth-child(3),
+            .hero-card:nth-child(4) { transform: none; }
+
+            .spotlight-features { grid-template-columns: 1fr; }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                right: 0;
+                background: var(--bg-cream);
+                flex-direction: column;
+                padding: 24px;
+                border-bottom: 1px solid var(--border-light);
+                gap: 16px;
+            }
+
+            nav.open { display: flex; }
+
+            .menu-toggle { display: block; }
+            header .btn { display: none; }
+            .hero-cta {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
 </head>
 <body>
-    <!-- Header -->
+
     <header>
         <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <img src="logo.jpg" alt="Riviera Tech Co. Logo">
-                    Riviera Tech Co.
-                </div>
-                <div class="header-contact">
-                    <a href="tel:8055195951" class="phone">(805) 519-5951</a>
-                    <a href="#contact" class="cta-button">Get Started</a>
-                </div>
-            </div>
+            <a href="#" class="logo">
+                <div class="logo-mark">R</div>
+                Riviera Tech Co.
+            </a>
+            <button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('open')">&#9776;</button>
+            <nav>
+                <a href="#services">Services</a>
+                <a href="#seniors">Senior Support</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#about">About</a>
+            </nav>
+            <a href="tel:8055195951" class="btn btn-primary">Schedule a Call</a>
         </div>
     </header>
 
-    <!-- Hero Section -->
     <section class="hero">
         <div class="container">
-            <h1>One Relationship.<br>Three Problems Solved.</h1>
-            <p class="tagline">IT for your business. Safety for your kids. Support for your parents.</p>
-            <p>Santa Barbara's MSP for your office technology, your children's internet safety, and your aging parents' tech support—as a monthly plan or a single visit, whichever fits.</p>
-            <a href="#contact" class="cta-button" style="display: inline-block; margin-top: 1rem;">Schedule a Consultation</a>
-        </div>
-    </section>
-
-    <!-- Three Problems -->
-    <section class="problems">
-        <div class="container">
-            <h2 class="section-title">Stop Juggling Multiple Tech Problems</h2>
-            <div class="problems-grid">
-                <div class="problem-card">
-                    <div class="problem-icon">💼</div>
-                    <h3>Your Office IT</h3>
-                    <p>Network management, security, backup, and helpdesk support. We monitor your systems 24/7 so you can focus on running your business—not fixing computers.</p>
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="local-badge">Serving Santa Barbara, Goleta &amp; Montecito</div>
+                    <div class="hero-label label">Local IT Support</div>
+                    <h1 class="display">One relationship.<br>Three problems <em>solved.</em></h1>
+                    <p class="lead">IT for your business. Safety for your kids. Support for your parents. One local partner who knows your whole technology world.</p>
+                    <div class="hero-cta">
+                        <a href="tel:8055195951" class="btn btn-primary btn-large">Schedule Consultation</a>
+                        <a href="tel:8055195951" class="hero-phone">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            (805) 519-5951
+                        </a>
+                    </div>
                 </div>
-                <div class="problem-card">
-                    <div class="problem-icon">🛡️</div>
-                    <h3>Your Kids' Safety</h3>
-                    <p>Internet safety consultation, parental controls, device management, and age-appropriate security education. Sleep better knowing your kids are protected online.</p>
-                </div>
-                <div class="problem-card">
-                    <div class="problem-icon">🧓</div>
-                    <h3>Senior &amp; Elderly Tech Support</h3>
-                    <p>Patient senior tech support for aging parents and elderly loved ones. Security issues, social media problems, basic troubleshooting—explained clearly, as many times as needed.</p>
+                <div class="hero-visual">
+                    <div class="hero-card">
+                        <div class="hero-card-icon office">&#128188;</div>
+                        <h4>Your Office IT</h4>
+                        <p>Network, security, backup &amp; 24/7 monitoring</p>
+                    </div>
+                    <div class="hero-card">
+                        <div class="hero-card-icon safety">&#128737;</div>
+                        <h4>Your Kids' Safety</h4>
+                        <p>Parental controls, safe browsing &amp; guidance</p>
+                    </div>
+                    <div class="hero-card">
+                        <div class="hero-card-icon senior">&#129491;</div>
+                        <h4>Senior Support</h4>
+                        <p>Patient, judgment-free help for aging parents</p>
+                    </div>
+                    <div class="hero-card" style="background: var(--accent); color: white; border-color: var(--accent);">
+                        <div class="hero-card-icon" style="background: rgba(255,255,255,0.15); color: white;">&#10003;</div>
+                        <h4 style="color: white;">One Monthly Plan</h4>
+                        <p style="color: rgba(255,255,255,0.8);">No juggling vendors. One call does it all.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Senior & Elderly Services -->
-    <section class="senior-services" id="senior-tech-support">
+    <section class="services section" id="services">
         <div class="container">
-            <h2 class="section-title">Senior &amp; Elderly Tech Support in Santa Barbara</h2>
-            <p class="senior-intro">
-                Patient, judgment-free tech help for older adults and aging parents — explained clearly, at your pace, for as long as it takes to feel confident.
-                <br>
-                <span class="senior-stat">73% of adults 65+ say they need help using a new device — <a href="https://www.pewresearch.org/internet/2017/05/17/technology-use-among-seniors/" target="_blank" rel="noopener">Pew Research Center</a></span>
-                <span class="senior-stat">1 in 4 Californians will be 60+ by 2030 — <a href="https://aging.ca.gov/Newsroom/Press_Release/January3025/" target="_blank" rel="noopener">CA Dept. of Aging</a></span>
-            </p>
+            <div class="section-header">
+                <span class="label">What We Do</span>
+                <h2 class="display">Stop juggling<br>multiple tech problems</h2>
+                <p>Most families and small businesses cobble together support from three different sources. We handle it all &mdash; with one relationship, one invoice, one person who knows your setup.</p>
+            </div>
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-icon">📱</div>
-                    <h3>Smartphone &amp; Tablet Help</h3>
-                    <p>Setup, apps, texting, photos, and getting comfortable with day-to-day use — on your own device, at your own pace.</p>
-                    <a class="learn-more" href="senior-smartphone-tablet-help.html">Learn more &rarr;</a>
+                    <div class="icon">&#128188;</div>
+                    <h3>Business IT &amp; MSP</h3>
+                    <p>Complete managed IT services for small offices. We monitor your systems 24/7 so you focus on running your business.</p>
+                    <ul>
+                        <li>Network management &amp; security</li>
+                        <li>Cloud backup &amp; disaster recovery</li>
+                        <li>Email &amp; productivity tools</li>
+                        <li>Help desk &amp; user support</li>
+                        <li>Proactive monitoring</li>
+                    </ul>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">📶</div>
-                    <h3>Wi-Fi, Email &amp; Internet Setup</h3>
-                    <p>Get connected and stay connected — router setup, email that actually works, and troubleshooting when it doesn't.</p>
-                    <a class="learn-more" href="senior-wifi-email-setup.html">Learn more &rarr;</a>
+                    <div class="icon">&#128737;</div>
+                    <h3>Family Internet Safety</h3>
+                    <p>Sleep better knowing your kids are protected online. We set up, configure, and teach you to manage parental controls.</p>
+                    <ul>
+                        <li>Parental control configuration</li>
+                        <li>Safe browsing &amp; search filters</li>
+                        <li>Social media &amp; gaming guidance</li>
+                        <li>Device management</li>
+                        <li>Age-appropriate security education</li>
+                    </ul>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">🔒</div>
-                    <h3>Password, Privacy &amp; Scam Protection</h3>
-                    <p>Secure passwords, spotting scams and phishing attempts, and locking down accounts so you can browse with confidence.</p>
-                    <a class="learn-more" href="senior-password-scam-protection.html">Learn more &rarr;</a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">📺</div>
-                    <h3>Streaming, Smart TV &amp; Sonos</h3>
-                    <p>Set up Netflix, YouTube, and your favorite shows on a smart TV or streaming device, plus Sonos and multi-room audio — no remote-control confusion, no in-wall wiring.</p>
-                    <a class="learn-more" href="senior-streaming-smart-tv-help.html">Learn more &rarr;</a>
-                </div>
-            </div>
-
-            <details class="free-resources">
-                <summary>Free &amp; low-cost help is also available</summary>
-                <p>If a paid visit isn't the right fit right now, these organizations offer free or low-cost tech support for seniors:</p>
-                <ul>
-                    <li><strong>Central Coast Commission for Senior Citizens</strong> (Area Agency on Aging for Santa Barbara County) — <a href="tel:8059259554">(805) 925-9554</a> — free tech help programs and referrals for qualifying seniors. <a href="https://centralcoastseniors.org/" target="_blank" rel="noopener">centralcoastseniors.org</a></li>
-                    <li><strong>Cyber-Seniors</strong> — <a href="tel:18442173057">1-844-217-3057</a> — free one-on-one tech help and webinars, nationwide. <a href="https://cyberseniors.org/" target="_blank" rel="noopener">cyberseniors.org</a></li>
-                    <li><strong>FCC Lifeline Program</strong> — a monthly discount on phone or internet service for qualifying low-income households. <a href="https://www.fcc.gov/lifeline-consumers" target="_blank" rel="noopener">fcc.gov/lifeline</a></li>
-                </ul>
-            </details>
-        </div>
-    </section>
-
-    <!-- How It Works -->
-    <section class="how-it-works">
-        <div class="container">
-            <h2 class="section-title">Everything You Need, One Monthly Service</h2>
-            <div class="features-list">
-                <div class="feature">
-                    <h4>✓ Office IT Management</h4>
-                    <p>Complete MSP services: network monitoring, user support, email & productivity tools, security & backup</p>
-                </div>
-                <div class="feature">
-                    <h4>✓ Remote & On-Site Support</h4>
-                    <p>Quick remote fixes plus 2 on-site visits per month included. Additional visits available.</p>
-                </div>
-                <div class="feature">
-                    <h4>✓ Internet Safety Setup</h4>
-                    <p>Parental controls configuration, safe browsing setup, gaming & social media guidance</p>
-                </div>
-                <div class="feature">
-                    <h4>✓ Senior &amp; Elderly Tech Support</h4>
-                    <p>Security issue resolution, social media account recovery, device setup & patient training</p>
-                </div>
-                <div class="feature">
-                    <h4>✓ Smart Home &amp; Audio Setup</h4>
-                    <p>Sonos and multi-room audio setup, smart speakers, and wireless home entertainment — no electrical or in-wall wiring work.</p>
-                </div>
-                <div class="feature">
-                    <h4>✓ Proactive Monitoring</h4>
-                    <p>We catch problems before they happen.</p>
-                </div>
-                <div class="feature">
-                    <h4>✓ One Phone Number</h4>
-                    <p>No more coordinating multiple vendors. One relationship handles everything.</p>
+                    <div class="icon">&#129491;</div>
+                    <h3>Senior Tech Support</h3>
+                    <p>Patient, unhurried, judgment-free help for older adults. Explained clearly, as many times as needed.</p>
+                    <ul>
+                        <li>Smartphone &amp; tablet training</li>
+                        <li>Wi-Fi, email &amp; internet setup</li>
+                        <li>Password &amp; scam protection</li>
+                        <li>Streaming &amp; smart TV help</li>
+                        <li>Social media account recovery</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Pricing -->
-    <section class="pricing" id="pricing">
+    <section class="spotlight section" id="seniors">
         <div class="container">
-            <h2 class="section-title">Simple, Predictable Pricing</h2>
+            <div class="spotlight-grid">
+                <div>
+                    <span class="label">Senior Support</span>
+                    <h2 class="display">Patient tech help<br>for Santa Barbara seniors</h2>
+                    <p style="color: var(--text-secondary); font-size: 1.0625rem; line-height: 1.7; margin-top: 16px;">If it takes explaining something three different ways to get you comfortable with your phone or laptop, that's just part of the job. No judgment. No rush. No talking down.</p>
+                    <div class="spotlight-stats">
+                        <div class="stat">
+                            <span class="stat-number">73%</span>
+                            <span class="stat-label">of adults 65+ need help with new devices</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1 in 4</span>
+                            <span class="stat-label">Californians will be 60+ by 2030</span>
+                        </div>
+                    </div>
+                    <div class="spotlight-features">
+                        <a href="senior-smartphone-tablet-help.html" class="feature-chip">
+                            <div class="icon">&#128241;</div>
+                            <div>
+                                <h4>Phone &amp; Tablet Help</h4>
+                                <span>Learn more &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="senior-wifi-email-setup.html" class="feature-chip">
+                            <div class="icon">&#128246;</div>
+                            <div>
+                                <h4>Wi-Fi &amp; Internet</h4>
+                                <span>Learn more &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="senior-password-scam-protection.html" class="feature-chip">
+                            <div class="icon">&#128274;</div>
+                            <div>
+                                <h4>Passwords &amp; Scams</h4>
+                                <span>Learn more &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="senior-streaming-smart-tv-help.html" class="feature-chip">
+                            <div class="icon">&#128250;</div>
+                            <div>
+                                <h4>Streaming &amp; Smart TV</h4>
+                                <span>Learn more &rarr;</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div style="background: var(--bg-warm); border-radius: var(--radius-lg); aspect-ratio: 4/5; display: grid; place-items: center; color: var(--text-muted); border: 1px solid var(--border-light);">
+                    <div style="text-align: center; padding: 40px;">
+                        <div style="font-size: 4rem; margin-bottom: 16px;">&#129491;</div>
+                        <p style="font-size: 0.9375rem; max-width: 280px;">Photo of a patient tech session with a senior client in their Santa Barbara home</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing section" id="pricing">
+        <div class="container">
+            <div class="section-header" style="text-align: center; margin-left: auto; margin-right: auto;">
+                <span class="label">Pricing</span>
+                <h2 class="display">Simple, predictable<br>monthly service</h2>
+                <p>One invoice. No hidden fees. Cancel anytime with 30 days notice.</p>
+            </div>
             <div class="pricing-grid">
-                <!-- Essential Business IT -->
-                <div class="price-box">
-                    <div>
-                        <h3 class="tier-name">Essential Business IT</h3>
-                        <div class="price">$350/month</div>
-                        <div class="price-details">
-                            <ul>
-                                <li>Up to 5 office devices</li>
-                                <li>Network management & security</li>
-                                <li>Remote support</li>
-                                <li>1 on-site visit/month</li>
-                                <li>Basic backup & monitoring</li>
-                            </ul>
-                            <p class="target">For: Small offices that just need IT, no family needs</p>
-                        </div>
-                    </div>
-                    <a href="#contact" class="cta-button">Get Started</a>
+                <div class="pricing-card">
+                    <h3>Essential Business IT</h3>
+                    <div class="price">$350<span>/mo</span></div>
+                    <div class="period">For offices that just need IT</div>
+                    <p class="description">Small offices without family tech needs. Core managed IT services.</p>
+                    <ul>
+                        <li>Up to 5 office devices</li>
+                        <li>Network management &amp; security</li>
+                        <li>Remote support</li>
+                        <li>1 on-site visit/month</li>
+                        <li>Basic backup &amp; monitoring</li>
+                    </ul>
+                    <a href="tel:8055195951" class="btn btn-secondary">Get Started</a>
                 </div>
-
-                <!-- Family Tech Package -->
-                <div class="price-box featured">
-                    <div class="featured-tag">Most Popular</div>
-                    <div>
-                        <h3 class="tier-name">Family Tech Package</h3>
-                        <div class="price">$500/month</div>
-                        <div class="price-details">
-                            <ul>
-                                <li>Up to 10 office devices</li>
-                                <li>Everything in Essential +</li>
-                                <li>Kids' internet safety & parental controls</li>
-                                <li>Senior parent tech support</li>
-                                <li>2 on-site visits/month</li>
-                                <li>Unlimited remote support</li>
-                            </ul>
-                            <p class="target">For: Entrepreneurs - juggling all three problems</p>
-                        </div>
-                    </div>
-                    <a href="#contact" class="cta-button">Get Started</a>
+                <div class="pricing-card featured">
+                    <h3>Family Tech Package</h3>
+                    <div class="price">$500<span>/mo</span></div>
+                    <div class="period">For entrepreneurs juggling it all</div>
+                    <p class="description">Our most popular plan. Business IT plus family safety and senior support.</p>
+                    <ul>
+                        <li>Up to 10 office devices</li>
+                        <li>Kids' internet safety setup</li>
+                        <li>Senior parent tech support</li>
+                        <li>2 on-site visits/month</li>
+                        <li>Unlimited remote support</li>
+                    </ul>
+                    <a href="tel:8055195951" class="btn btn-primary">Get Started</a>
                 </div>
-
-                <!-- Premium Business + Family -->
-                <div class="price-box">
-                    <div>
-                        <h3 class="tier-name">Premium Business + Family</h3>
-                        <div class="price">$850/month</div>
-                        <div class="price-details">
-                            <ul>
-                                <li>Up to 20 office devices</li>
-                                <li>Everything in Family Tech Package +</li>
-                                <li>Priority support (2-hour response)</li>
-                                <li>4 on-site visits/month</li>
-                                <li>Advanced security & compliance</li>
-                                <li>Quarterly tech strategy sessions</li>
-                                <li>Extended family support</li>
-                            </ul>
-                            <p class="target">For: Larger offices or multi-location families</p>
-                        </div>
-                    </div>
-                    <a href="#contact" class="cta-button">Get Started</a>
+                <div class="pricing-card">
+                    <h3>Premium Business + Family</h3>
+                    <div class="price">$850<span>/mo</span></div>
+                    <div class="period">For larger offices &amp; multi-location families</div>
+                    <p class="description">Priority support and advanced security for growing operations.</p>
+                    <ul>
+                        <li>Up to 20 office devices</li>
+                        <li>Priority support (2-hr response)</li>
+                        <li>4 on-site visits/month</li>
+                        <li>Advanced security &amp; compliance</li>
+                        <li>Quarterly strategy sessions</li>
+                    </ul>
+                    <a href="tel:8055195951" class="btn btn-secondary">Get Started</a>
                 </div>
-
-                <!-- Senior Tech Help - Single Visit -->
-                <div class="price-box">
-                    <div>
-                        <h3 class="tier-name">Senior Tech Help</h3>
-                        <div class="price">$125/hour</div>
-                        <div class="price-details">
-                            <ul>
-                                <li>1-hour minimum, no contract</li>
-                                <li>In-home or remote support</li>
-                                <li>Smartphone, tablet &amp; computer help</li>
-                                <li>Scam &amp; password protection</li>
-                                <li>Patient, one-on-one training</li>
-                            </ul>
-                            <p class="target">For: A one-time visit or occasional help — no monthly plan needed</p>
-                        </div>
-                    </div>
-                    <a href="#contact" class="cta-button">Get Started</a>
+                <div class="pricing-card">
+                    <h3>Senior Tech Help</h3>
+                    <div class="price">$125<span>/hr</span></div>
+                    <div class="period">One-time visits, no contract</div>
+                    <p class="description">For seniors who need occasional help without a monthly commitment.</p>
+                    <ul>
+                        <li>1-hour minimum</li>
+                        <li>In-home or remote</li>
+                        <li>Smartphone &amp; computer help</li>
+                        <li>Scam &amp; password protection</li>
+                        <li>Patient one-on-one training</li>
+                    </ul>
+                    <a href="tel:8055195951" class="btn btn-secondary">Get Started</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Why Choose Us -->
-    <section class="why-us">
+    <section class="section">
         <div class="container">
-            <h2 class="section-title">Why Riviera Tech Co?</h2>
-            <div class="why-us-grid">
-                <div class="why-card">
-                    <h3>🏠 Local & Accountable</h3>
-                    <p>We live in Santa Barbara. You'll see us at Chamber events, school functions, and community gatherings. Not a faceless call center—a real local business owner who cares about reputation in this community.</p>
+            <div class="section-header" style="text-align: center; margin-left: auto; margin-right: auto;">
+                <span class="label">Why Us</span>
+                <h2 class="display">Local. Personal.<br>Invested in your success.</h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="icon">&#127968;</div>
+                    <h3>Truly Local</h3>
+                    <p>We live in Santa Barbara. You'll see us at Chamber events, school functions, and around town. Not a call center &mdash; a real local business owner who cares about reputation.</p>
                 </div>
-                <div class="why-card">
-                    <h3>🎓 Education Over Dependency</h3>
-                    <p>We teach you to handle common problems yourself. We don't want you dependent on us—we want you confident and capable. Our success comes from your independence and word-of-mouth referrals.</p>
+                <div class="why-item">
+                    <div class="icon">&#127891;</div>
+                    <h3>Teach, Don't Trap</h3>
+                    <p>We teach you to handle common problems yourself. Our success comes from your independence and word-of-mouth referrals, not keeping you dependent.</p>
                 </div>
-                <div class="why-card">
-                    <h3>🤝 One Relationship</h3>
-                    <p>Stop juggling IT vendors, Geek Squad for parents, and figuring out kids' safety alone. One consistent support person who knows your entire technology ecosystem.</p>
+                <div class="why-item">
+                    <div class="icon">&#129309;</div>
+                    <h3>One Relationship</h3>
+                    <p>Stop juggling IT vendors, Geek Squad for parents, and figuring out kids' safety alone. One consistent person who knows your entire technology ecosystem.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Founder Bio -->
-    <section class="founder-bio">
+    <section class="founder section" id="about">
         <div class="container">
-            <h2 class="section-title">Meet Joshua, Your Local Tech Ally</h2>
-            <div class="bio-wrap">
-                <div class="bio-photo-placeholder">JT</div>
-                <div class="bio-text">
-                    <h3>Joshua Trimmell, Founder</h3>
-                    <p>Joshua founded Riviera Tech Co. in 2024 after two decades of hands-on technology experience — from managing enterprise accounts at companies like Yardi Systems to running network operations as an MSP engineer and overseeing HIPAA-compliant systems as an IT Director. He holds a B.S. in Telecommunications &amp; Management.</p>
-                    <p>His connection to senior tech support goes back further than his career, though. Joshua grew up around his mom's beauty shop, surrounded by her regulars — mostly women in their 70s, 80s, and 90s who welcomed a curious kid into their conversations. People have always told him he's an "old soul," and he's been comfortable around older folks ever since. These days that shows up in a practical way, too: helping his own parents navigate the tech that increasingly runs daily life.</p>
-                    <p>That's the philosophy behind Riviera Tech Co.'s senior support — patient, unhurried, and judgment-free. If it takes explaining something three different ways to get you comfortable with your phone or laptop, that's just part of the job.</p>
-                    <p class="bio-credentials">B.S. Telecommunications &amp; Management &middot; Former Technical Account Manager, Yardi Systems &middot; Former IT Director, Obran Cooperative &middot; Santa Barbara, CA</p>
+            <div class="founder-grid">
+                <div class="founder-photo">
+                    <div class="founder-photo-placeholder">
+                        <div style="font-size: 4rem;">&#128100;</div>
+                        <p>Founder photo</p>
+                    </div>
+                </div>
+                <div class="founder-content">
+                    <span class="label">Meet Your Tech Ally</span>
+                    <h2 class="display">Joshua Trimmell,<br>Founder</h2>
+                    <p>Joshua founded Riviera Tech Co. in 2024 after two decades of hands-on technology experience &mdash; from managing enterprise accounts at companies like Yardi Systems to running network operations as an MSP engineer and overseeing HIPAA-compliant systems as an IT Director.</p>
+                    <p>His connection to senior tech support goes back further than his career, though. Joshua grew up around his mom's beauty shop, surrounded by her regulars &mdash; mostly women in their 70s, 80s, and 90s who welcomed a curious kid into their conversations. People have always told him he's an "old soul."</p>
+                    <p>That's the philosophy behind Riviera Tech Co. &mdash; patient, unhurried, and judgment-free. If it takes explaining something three different ways to get you comfortable with your phone or laptop, that's just part of the job.</p>
+                    <div class="founder-meta">
+                        <span>B.S. Telecommunications &amp; Management</span>
+                        <span>Former Technical Account Manager, Yardi Systems</span>
+                        <span>Former IT Director, Obran Cooperative</span>
+                        <span>Santa Barbara, CA</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="contact">
+    <section class="cta">
         <div class="container">
-            <h2>Ready to Simplify Your Tech Life?</h2>
-            <div class="contact-info">
-                <p style="font-size: 2rem; margin-bottom: 1rem;"><strong>(805) 519-5951</strong></p>
-                <p>Serving Santa Barbara, Goleta, Montecito, and Carpinteria</p>
-                <p style="margin-top: 2rem;">Call us today for a free consultation. Let's talk about how we can take the tech stress off your plate.</p>
-            </div>
+            <h2 class="display">Ready to simplify<br>your tech life?</h2>
+            <p>Serving Santa Barbara, Goleta, Montecito, and Carpinteria. Call today for a free consultation.</p>
+            <a href="tel:8055195951" class="btn btn-primary btn-large">Schedule Free Consultation</a>
+            <a href="tel:8055195951" class="cta-phone">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (805) 519-5951
+            </a>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; 2024&ndash;2026 Riviera Tech Co. | Santa Barbara, CA | (805) 519-5951</p>
-            <p style="margin-top: 0.5rem; font-size: 0.9rem;">Managed IT Services • Family Technology Management • Local Support You Can Trust</p>
+            <div>&copy; 2024&ndash;2026 Riviera Tech Co. | Santa Barbara, CA</div>
+            <div>
+                <a href="tel:8055195951">(805) 519-5951</a> &middot;
+                Managed IT &middot; Family Technology &middot; Local Support
+            </div>
         </div>
     </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.section-header, .service-card, .pricing-card, .why-item, .feature-chip, .spotlight-stats, .founder-content').forEach(el => {
+            el.classList.add('fade-in');
+            observer.observe(el);
+        });
+
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    document.querySelector('nav').classList.remove('open');
+                }
+            });
+        });
+    </script>
+
 </body>
 </html>
