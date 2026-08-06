@@ -2,14 +2,23 @@
   <circle cx="32" cy="32" r="28" fill="none" stroke="#1B5E5E" stroke-width="2"/>
   <rect x="14" y="14" width="36" height="36" rx="2" fill="none" stroke="#1B5E5E" stroke-width="2" transform="rotate(45 32 32)"/>
   <rect x="14" y="14" width="36" height="36" rx="2" fill="none" stroke="#1B5E5E" stroke-width="2"/>
-  <circle cx="32" cy="32" r="12" fill="none" stroke="#C9A96E" stroke-width="2.5"/>
-  <rect x="30" y="18" width="4" height="4" rx="1" fill="#C9A96E"/>
-  <rect x="30" y="42" width="4" height="4" rx="1" fill="#C9A96E"/>
-  <rect x="18" y="30" width="4" height="4" rx="1" fill="#C9A96E"/>
-  <rect x="42" y="30" width="4" height="4" rx="1" fill="#C9A96E"/>
-  <rect x="21.5" y="21.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 23.5 23.5)"/>
-  <rect x="38.5" y="38.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 40.5 40.5)"/>
-  <rect x="21.5" y="38.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 23.5 40.5)"/>
-  <rect x="38.5" y="21.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 40.5 23.5)"/>
-  <circle cx="32" cy="32" r="5" fill="#C9A96E"/>
+  <!-- Dharma wheel: 8 spokes -->
+  <line x1="20" y1="32" x2="44" y2="32" stroke="#C9A96E" stroke-width="2"/>
+  <line x1="32" y1="20" x2="32" y2="44" stroke="#C9A96E" stroke-width="2"/>
+  <line x1="23.515" y1="23.515" x2="40.485" y2="40.485" stroke="#C9A96E" stroke-width="2"/>
+  <line x1="23.515" y1="40.485" x2="40.485" y2="23.515" stroke="#C9A96E" stroke-width="2"/>
+  <!-- Ring on top -->
+  <circle cx="32" cy="32" r="9" fill="none" stroke="#C9A96E" stroke-width="2.5"/>
+  <!-- Terminals at r=12 -->
+  <circle cx="44" cy="32" r="1.5" fill="#C9A96E"/>
+  <circle cx="20" cy="32" r="1.5" fill="#C9A96E"/>
+  <circle cx="32" cy="44" r="1.5" fill="#C9A96E"/>
+  <circle cx="32" cy="20" r="1.5" fill="#C9A96E"/>
+  <circle cx="40.485" cy="40.485" r="1.5" fill="#C9A96E"/>
+  <circle cx="23.515" cy="23.515" r="1.5" fill="#C9A96E"/>
+  <circle cx="23.515" cy="40.485" r="1.5" fill="#C9A96E"/>
+  <circle cx="40.485" cy="23.515" r="1.5" fill="#C9A96E"/>
+  <!-- Two-tone hub -->
+  <circle cx="32" cy="32" r="4" fill="#C9A96E"/>
+  <circle cx="32" cy="32" r="1.5" fill="#1B5E5E"/>
 </svg>
