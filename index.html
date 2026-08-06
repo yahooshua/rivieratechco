@@ -7,6 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <style>
         :root {
             --bg-cream: #F5F3ED;
@@ -15,8 +16,8 @@
             --text-primary: #1C1A1A;
             --text-secondary: rgba(28, 26, 26, 0.60);
             --text-muted: rgba(28, 26, 26, 0.40);
-            --accent: #2D5A5A;
-            --accent-hover: #234848;
+            --accent: #1B5E5E;
+            --accent-hover: #144A4A;
             --accent-light: rgba(45, 90, 90, 0.08);
             --border: rgba(28, 26, 26, 0.10);
             --border-light: rgba(28, 26, 26, 0.06);
@@ -96,13 +97,9 @@
         .logo-mark {
             width: 32px;
             height: 32px;
-            background: var(--accent);
-            border-radius: var(--radius-sm);
             display: grid;
             place-items: center;
-            color: white;
-            font-size: 14px;
-            font-weight: 700;
+            flex-shrink: 0;
         }
 
         nav {
@@ -844,7 +841,21 @@
     <header>
         <div class="container">
             <a href="#" class="logo">
-                <div class="logo-mark">R</div>
+                <svg class="logo-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="32" cy="32" r="28" stroke="#1B5E5E" stroke-width="2" fill="none"/>
+                    <rect x="14" y="14" width="36" height="36" rx="2" stroke="#1B5E5E" stroke-width="2" fill="none" transform="rotate(45 32 32)"/>
+                    <rect x="14" y="14" width="36" height="36" rx="2" stroke="#1B5E5E" stroke-width="2" fill="none"/>
+                    <circle cx="32" cy="32" r="12" stroke="#C9A96E" stroke-width="2.5" fill="none"/>
+                    <rect x="30" y="18" width="4" height="4" rx="1" fill="#C9A96E"/>
+                    <rect x="30" y="42" width="4" height="4" rx="1" fill="#C9A96E"/>
+                    <rect x="18" y="30" width="4" height="4" rx="1" fill="#C9A96E"/>
+                    <rect x="42" y="30" width="4" height="4" rx="1" fill="#C9A96E"/>
+                    <rect x="21.5" y="21.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 23.5 23.5)"/>
+                    <rect x="38.5" y="38.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 40.5 40.5)"/>
+                    <rect x="21.5" y="38.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 23.5 40.5)"/>
+                    <rect x="38.5" y="21.5" width="4" height="4" rx="1" fill="#C9A96E" transform="rotate(45 40.5 23.5)"/>
+                    <circle cx="32" cy="32" r="5" fill="#C9A96E"/>
+                </svg>
                 Riviera Tech Co.
             </a>
             <button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('open')">&#9776;</button>
